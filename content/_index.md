@@ -22,12 +22,12 @@ sections:
         enable: true
         prefix: "Specialising in"
         strings:
-          - "Information Rights & Data Protectione"
+          - "Information Rights & Data Protection"
           - "Regulatory Policy & Governance"
           - "Risk Assessment & ISO 27001"
           - "Strategic Research & Analysis"
         type_speed: 70
-        delete_speed: 40Foresnsics
+        delete_speed: 40
         pause_time: 2500
       cta_buttons:
         - text: View My Work
@@ -46,14 +46,14 @@ sections:
           dark: "#0a0a0f"
       spacing:
         padding: ["6rem", "0", "4rem", "0"]
-  
+
   # Filterable Portfolio - Alpine.js powered project filtering
   - block: portfolio
     id: projects
     content:
       title: "Featured Projects"
       subtitle: "A selection of my recent security and risk projects"
-      count: 5
+      count: 6
       filters:
         folders:
           - projects
@@ -61,15 +61,13 @@ sections:
         - name: All
           tag: '*'
         - name: GRC & Risk Management
-          tag: GRC  
-        - name: eDiscovery 
+          tag: GRC
+        - name: eDiscovery
           tag: eDiscovery
-        - name: Cloud 
+        - name: Cloud
           tag: Cloud
         - name: Digital Forensics
           tag: Forensics
-
-
       default_button_index: 0
       # Archive link auto-shown if more projects exist than 'count' above
       # archive:
@@ -84,69 +82,68 @@ sections:
           dark: "#0d0d12"
       spacing:
         padding: ["4rem", "0", "4rem", "0"]
-  
- 
-  # Visual Security Stack - Icons organized by category
+
+  # Visual Security Stack - Icons organised by category
   - block: tech-stack
     id: skills
     content:
       title: "Expertise & Regulatory Tools"
       subtitle: "Bridging the gap between technical security and information rights"
       categories:
-      - name: Blue Team & Incident Response
-        items:
-          - name: Windows Security & Event Analysis
-            icon: devicon/windows11
-          - name: Linux Security
-            icon: devicon/linux
-          - name: Network Traffic Analysis (Wireshark)
-            icon: custom/wireshark
-          - name: Incident Response 
-            icon: custom/incident
+        - name: Governance & Regulation
+          items:
+            - name: Risk Management & GRC
+              icon: custom/risk
+            - name: Data Protection & DLP
+              icon: custom/data
+            - name: Identity & Access Management (IAM)
+              icon: custom/identity
+            - name: Cloud Security Fundamentals (Azure)
+              icon: devicon/azure
 
-      - name: Governance & Regulation
-        items:
-          - name: Risk Management & GRC
-            icon: custom/risk
-          - name: Identity & Access Management (IAM)
-            icon: custom/identity
-          - name: Data Protection & DLP
-            icon: custom/data
-          - name: Cloud Security Fundamentals (Azure)
-            icon: devicon/azure
+        - name: eDiscovery & Legal Technology
+          items:
+            - name: Relativity
+              icon: custom/relativity
+            - name: Microsoft Purview eDiscovery
+              icon: custom/purview
+            - name: Legal Hold & Retention
+              icon: custom/legal
+            - name: Evidence Handling & Documentation
+              icon: custom/document
 
-      - name: eDiscovery & Legal Technology
-        items:
-          - name: Relativity
-            icon: custom/relativity
-          - name: Microsoft Purview eDiscovery
-            icon: custom/purview
-          - name: Legal Hold & Retention
-            icon: custom/legal
-          - name: Evidence Handling & Documentation
-            icon: custom/document
+        - name: Blue Team & Incident Response
+          items:
+            - name: Windows Security & Event Analysis
+              icon: devicon/windows11
+            - name: Linux Security
+              icon: devicon/linux
+            - name: Network Traffic Analysis (Wireshark)
+              icon: custom/wireshark
+            - name: Incident Response
+              icon: custom/incident
 
-      - name: Programming & Automation
-        items:
-          - name: Python (Security Scripting)
-            icon: devicon/python
-          - name: SQL / MySQL
-            icon: devicon/mysql
-          - name: PowerShell Automation
-            icon: devicon/powershell
-          - name: Git & GitHub
-            icon: brands/github
-          - name: C# Development 
-            icon: devicon/csharp
+        - name: Programming & Automation
+          items:
+            - name: Python (Security Scripting)
+              icon: devicon/python
+            - name: SQL / MySQL
+              icon: devicon/mysql
+            - name: PowerShell Automation
+              icon: devicon/powershell
+            - name: Git & GitHub
+              icon: brands/github
+            - name: C# Development
+              icon: devicon/csharp
 
-      - name: Security Awareness & Risk Context
-        items:
-          - name: Network Reconnaissance (Nmap)
-            icon: custom/nmap
-          - name: Web Application Testing (Burp Suite)
-            icon: custom/burpsuite
-          - name: Kali Linux (Lab Environment)
-            icon: custom/kali
+        - name: Testing & Lab Environments
+          items:
+            - name: Network Reconnaissance (Nmap)
+              icon: custom/nmap
+            - name: Web Application Testing (Burp Suite)
+              icon: custom/burpsuite
+            - name: Kali Linux (Lab Environment)
+              icon: custom/kali
 
     design:
       style: grid
@@ -191,50 +188,12 @@ sections:
       spacing:
         padding: ["4rem", "0", "4rem", "0"]
 
-  
-  # Experience Timeline
+  # Experience Timeline - pulls from the author profile (content/authors/me)
   - block: resume-experience
     id: experience
     content:
       title: Experience
       date_format: Jan 2006
-      items:
-        - title: Senior Software Engineer
-          company: Tech Corp
-          company_url: ''
-          company_logo: ''
-          location: San Francisco, CA
-          date_start: '2023-01-01'
-          date_end: ''
-          description: |2-
-            * Lead development of microservices architecture serving 1M+ users
-            * Improved API response time by 40% through optimization
-            * Mentored team of 5 junior developers
-            * Tech stack: React, Node.js, PostgreSQL, AWS
-        - title: Full-Stack Developer
-          company: Startup Inc
-          company_url: ''
-          company_logo: ''
-          location: Remote
-          date_start: '2021-06-01'
-          date_end: '2022-12-31'
-          description: |2-
-            * Built and deployed 3 production applications from scratch
-            * Implemented CI/CD pipeline reducing deployment time by 60%
-            * Collaborated with design team on UI/UX improvements
-            * Tech stack: Next.js, Express, MongoDB, Docker
-        - title: Junior Developer
-          company: Web Agency
-          company_url: ''
-          company_logo: ''
-          location: New York, NY
-          date_start: '2020-01-01'
-          date_end: '2021-05-31'
-          description: |2-
-            * Developed client websites using modern web technologies
-            * Maintained and updated legacy codebases
-            * Participated in code reviews and agile ceremonies
-            * Tech stack: React, WordPress, PHP, MySQL
     design:
       columns: '1'
       background:
@@ -243,8 +202,7 @@ sections:
           dark: "#08080c"
       spacing:
         padding: ["4rem", "0", "4rem", "0"]
-  
-  
+
   - block: collection
     id: writeups
     content:
@@ -257,7 +215,7 @@ sections:
         exclude_featured: false
       count: 6
       order: desc
-      design:
+    design:
       view: card
       columns: 3
       background:
@@ -266,15 +224,15 @@ sections:
           dark: "#08080c"
       spacing:
         padding: ["4rem", "0", "4rem", "0"]
-  
+
   # Contact Section
   - block: contact-info
     id: contact
     content:
       title: Get In Touch
-      subtitle: 
+      subtitle:
       text: |-
-          I am currently seeking cybersecurity graduate roles or early-career opportunities. Whether you are looking to hire, collaborate, or just want to say hi, feel free to reach out!
+          I am currently seeking roles in governance, risk and compliance, data protection and eDiscovery. Whether you are looking to hire, collaborate, or just want to say hi, feel free to reach out.
       email: antoinemindaoudou@gmail.com
       autolink: true
     design:
@@ -285,13 +243,13 @@ sections:
           dark: "#0d0d12"
       spacing:
         padding: ["4rem", "0", "4rem", "0"]
-  
+
   # CTA Card
   - block: cta-card
     content:
       title: "Open to Opportunities"
       text: |-
-        I'm currently seeking **graduate cybersecurity roles**, internships, or early-career opportunities in **GRC, Forensics, Cloud Security, or Blue Team operations**.
+        I'm currently seeking **graduate and early-career roles** in **governance, risk and compliance, data protection and eDiscovery**, and I'm open to security operations.
     design:
       card:
         # Light mode: soft pastel theme gradient | Dark mode: rich deep gradient

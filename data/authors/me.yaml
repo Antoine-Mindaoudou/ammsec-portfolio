@@ -8,22 +8,21 @@ name:
   family: Mindaoudou
 
 postnominals:
-  - "MSc Cyber (Blue Team (BTL1), GRC & eDiscovery | Security+ | Relativity RCP)"
+  - "MSc"
   - "Security+"
   - "BTL1"
   - "SC-900"
   - "Relativity RCP"
 
 status:
-  icon: "" 
+  icon: ""
 
-role: "MSc Cybersecurity Student · Blue Team, GRC & eDiscovery"
+role: "MSc Cyber Security, Distinction · GRC, Data Protection & eDiscovery"
 
 email: "antoinemindaoudou@gmail.com"
 
-bio: 
-
- MSc Cybersecurity student at Manchester Metropolitan University with a dedicated focus on Information Rights, Governance, and Regulatory Compliance. My work bridges the gap between technical security and legal frameworks, such as the UK GDPR and ISO 27001. I am motivated by the challenge of protecting individual data rights in a digital age through evidence-based policy research, risk quantification, and collaborative stakeholder engagement.
+bio: |
+  
 
 affiliations:
   - name: Manchester Metropolitan University
@@ -31,89 +30,104 @@ affiliations:
 
 links:
   - icon: brands/github
-    url: https://github.com/Yelodash
+    url: https://github.com/Antoine-Mindaoudou
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/moustapha-antoine-mindaoudou-6123311a3/
+    url: https://www.linkedin.com/in/moustapha-antoine-mindaoudou/
 
 interests:
-  - Blue Team & Defensive Security
   - Governance, Risk & Compliance (GRC)
+  - Data Protection & Information Rights
   - eDiscovery & Legal Technology
-  - Cloud & Identity Security
-  - Digital Forensics & Incident Response
+  - Blue Team & Defensive Security
+  - Digital Forensics
 
 education:
-  - degree: MSc Cyber Security
+  - degree: MSc Cyber Security (Distinction)
     institution: Manchester Metropolitan University
     start: 2025-09-01
     end: 2026-09-30
     summary: |
-      A comprehensive curriculum covering technical security operations and incident response, with a strong emphasis on information governance, risk management, and regulatory frameworks.
+      Modules included Information Security Management, Secure Systems Development, Cryptography and Applications, and Principles and Practices of Digital Forensics. Dissertation: Demonstrating Privacy Risks on Data Trading Platforms, which built a compliance assessment tool that reports what a data release actually achieved rather than what was asked of it, and verifies its own answers with code that shares nothing with the engines producing them.
 
-  - degree: BSc (Hons) Games Design and Production
+  - degree: BSc (Hons) Games Design and Production (2:1)
     institution: University of Salford
     start: 2022-09-01
     end: 2025-06-30
     summary: |
-      Developed strong project management and collaborative skills within multidisciplinary teams to deliver complex digital products.
+      Three years building things people interact with, delivered to deadline in multidisciplinary teams. Covered C# development, version control and the habit of testing something properly before claiming it works.
 
-  - degree: Game and Interactive Media Design
+  - degree: Game and Interactive Media Design (Distinction)
     institution: The Manchester College
     start: 2021-09-01
     end: 2022-09-01
     summary: |
-      Developed logic, systems thinking, and scripting skills (C#) essential for application security. Experience working in agile multidisciplinary teams and rigorous software testing.
+      Logic, systems thinking and scripting in C#, alongside agile team working and software testing.
 
 experience:
-- role: Receptionist 
-  org: Forest Sofa Limited
-  start: 2022-12-01
-  end: 2025-06-01
-  summary: |
-    From 2022 to 2025, I worked as a Sales Associate where I conducted initial customer consultations, identified requirements, and supported clients throughout the purchasing process. I handled confidential customer and financial information using Sage 200, ensuring accuracy and secure record management. I resolved customer queries professionally, coordinated with internal teams to address issues, and provided basic first-line IT support for internal systems and website-related matters when required.
+  - role: Guest Services Assistant & Sous Chef
+    org: Class 1 Personnel
+    start: 2026-09-01
+    end: ''
+    summary: |
+      Agency work across two Manchester sites. Sous chef at Manchester United, and guest services at Candlelight concert events. Both run on a rota I set week to week, which suits working around applications and my own projects.
 
+  - role: Guest Services Assistant
+    org: Fever
+    start: 2026-02-01
+    end: 2026-09-01
+    summary: |
+      Front of house at Bubble Planet, an immersive exhibition in Manchester. I welcomed and checked in visitors, delivered the pre-entry briefing covering the route and the safety rules, then guided groups through and kept an eye on the floor. The briefing was the same every time and the group never was, so most of the job was reading who was in front of me and adjusting. I also handled admissions and merchandise on till and card systems through peak trading.
 
-
+  - role: Receptionist Sales
+    org: Forest Sofa Limited
+    start: 2022-12-01
+    end: 2025-06-01
+    summary: |
+      First point of contact for the showroom and for everything coming in by phone and email. I handled client and financial records in Sage 200, where accuracy mattered because other people relied on those records later. I checked documentation and confirmed figures before anything was processed, logged queries and chased them across departments until they were actually closed, and ran customer consultations from first visit through to order. I also did the first-line IT support, troubleshooting internal systems and the website and then explaining the fix to someone who did not want to hear about the cause.
 
 skills:
-  - name: Blue Team & Security
-    items:
-      - label: Security Operations Fundamentals
-        level: 4
-      - label: Incident Response Basics
-        level: 4
-      - label: Vulnerability Management (Qualys)
-        level: 3
-
   - name: GRC & Compliance
     items:
-      - label: Cyber Risk Management
+      - label: ISO 27001 & ISO 27005 Control Mapping
         level: 4
-      - label: Governance & Policy
+      - label: Risk Assessment & Risk Registers
+        level: 4
+      - label: UK GDPR & Data Protection Act 2018
+        level: 4
+      - label: Policy, Evidence & Audit Readiness
         level: 3
-      - label: Identity & Access Management
-        level: 3
-      - label: Data Protection & DLP
+      - label: Supplier & Third-Party Assurance
         level: 3
 
   - name: eDiscovery & Legal Tech
     items:
       - label: Relativity (RCP)
         level: 4
-      - label: Microsoft Purview (Retention/eDiscovery)
+      - label: Microsoft Purview (Retention / eDiscovery)
         level: 3
-      - label: Documentation & Case Support
+      - label: Document Review, Redaction & Case Support
         level: 4
+
+  - name: Blue Team & Security Operations
+    items:
+      - label: SIEM & Log Analysis (Splunk, ELK, Wazuh)
+        level: 3
+      - label: Phishing Analysis & Triage
+        level: 4
+      - label: Incident Response Fundamentals
+        level: 3
 
   - name: Technical
     items:
+      - label: Python
+        level: 3
+      - label: SQL / MySQL
+        level: 3
       - label: Linux
         level: 3
-      - label: Python (basic scripting)
+      - label: Microsoft Azure
         level: 3
-      - label: SQL / MySQL basics
-        level: 3
-      - label: Windows & Active Directory fundamentals
+      - label: Windows & Active Directory Fundamentals
         level: 3
 
 languages:
@@ -125,4 +139,3 @@ languages:
     label: Fluent
 
 awards: []
-
